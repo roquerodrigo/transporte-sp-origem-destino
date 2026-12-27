@@ -54,7 +54,7 @@ cp demanda.pmtiles fluxos.pmtiles resumo.json fluxos*.csv fluxos*.parquet ../../
   da ida; `MOTIVO_D` é o motivo **literal do destino** (metade das viagens é volta pra casa). As
   viagens usam `MOTIVO_D`.
 - **CRS:** a pesquisa é Córrego Alegre UTM 23S (`EPSG:22523`, metros); tudo é processado em
-  metros e reprojetado para WGS84 só na exportação (`export._to_wgs`).
+  metros e reprojetado para WGS84 só na exportação (`export/projection.py`).
 - **Heatmap não pode dropar pontos:** o `tippecanoe` da demanda usa `-r1 --no-tile-size-limit`
   (mantém todos os ~135k pontos em todo zoom); `--drop-densest-as-needed` distorceria a densidade.
 - **PMTiles atrás do Cloudflare:** o range request quebra (tira `accept-ranges`, gzipa). Os dois
